@@ -110,4 +110,4 @@ This project demonstrates how raw ecommerce data can be transformed into actiona
 
 ## 🔗 Connect with Me
 - LinkedIn: www.linkedin.com/in/vaibhav-puri-802256320
-- GitHub: [(Add your link)](https://github.com/purivaibhav2004)
+- GitHub: https://github.com/purivaibhav2004
